@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PuppyLove - Adopta un Amigo Peludo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">
+        <span class="logo-icon">🐾</span>
+        <span class="logo-text">PuppyLove</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#perritos">Perritos</a></li>
+        <li><a href="#sobre">Sobre Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Encuentra a tu <span class="highlight">mejor amigo</span></h1>
+      <p class="hero-subtitle">Dale un hogar lleno de amor a un perrito que te está esperando</p>
+      <a href="#perritos" class="btn btn-primary">Ver Perritos</a>
+    </div>
+    <div class="hero-decoration">
+      <div class="floating-paw paw-1">🐾</div>
+      <div class="floating-paw paw-2">🐾</div>
+      <div class="floating-paw paw-3">🐾</div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="container">
+      <div class="stat-item">
+        <span class="stat-number" data-target="500">0</span>
+        <span class="stat-label">Perritos Adoptados</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="120">0</span>
+        <span class="stat-label">Familias Felices</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="50">0</span>
+        <span class="stat-label">Esperando Hogar</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perritos Section -->
+  <section id="perritos" class="perritos">
+    <div class="container">
+      <h2 class="section-title">Nuestros Perritos</h2>
+      <p class="section-subtitle">Conoce a estos adorables amigos que buscan un hogar</p>
+      
+      <!-- Filtros -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="pequeno">Pequeños</button>
+        <button class="filter-btn" data-filter="mediano">Medianos</button>
+        <button class="filter-btn" data-filter="grande">Grandes</button>
+      </div>
+
+      <!-- Grid de perritos -->
+      <div class="perritos-grid" id="perritosGrid">
+        <!-- Las cards se generarán con JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre Nosotros -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <div class="sobre-content">
+        <div class="sobre-text">
+          <h2 class="section-title">Sobre Nosotros</h2>
+          <p>Somos un refugio dedicado a rescatar, rehabilitar y encontrar hogares amorosos para perritos abandonados. Cada día trabajamos con pasión para darles una segunda oportunidad.</p>
+          <ul class="features-list">
+            <li>
+              <span class="feature-icon">❤️</span>
+              <div>
+                <strong>Amor Incondicional</strong>
+                <p>Cuidamos a cada perrito con cariño y dedicación</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon">🏥</span>
+              <div>
+                <strong>Atención Veterinaria</strong>
+                <p>Todos nuestros perritos están vacunados y esterilizados</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon">🏠</span>
+              <div>
+                <strong>Proceso de Adopción</strong>
+                <p>Te acompañamos en todo el proceso de adopción</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="sobre-image">
+          <div class="image-card">
+            <div class="image-placeholder">
+              <span>🐕</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="testimonios">
+    <div class="container">
+      <h2 class="section-title">Familias Felices</h2>
+      <div class="testimonios-slider" id="testimoniosSlider">
+        <div class="testimonio-card active">
+          <p class="testimonio-text">"Adoptar a Max fue la mejor decisión de nuestras vidas. Nos ha llenado de alegría y amor incondicional."</p>
+          <div class="testimonio-author">
+            <div class="author-avatar">👨‍👩‍👧</div>
+            <div>
+              <strong>Familia García</strong>
+              <span>Adoptaron a Max</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <p class="testimonio-text">"Luna llegó a iluminar nuestro hogar. El proceso de adopción fue muy sencillo y nos ayudaron en todo momento."</p>
+          <div class="testimonio-author">
+            <div class="author-avatar">👩</div>
+            <div>
+              <strong>María López</strong>
+              <span>Adoptó a Luna</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <p class="testimonio-text">"Rocky se convirtió en el mejor compañero de juegos para mis hijos. ¡Estamos muy agradecidos!"</p>
+          <div class="testimonio-author">
+            <div class="author-avatar">👨‍👦‍👦</div>
+            <div>
+              <strong>Carlos Mendoza</strong>
+              <span>Adoptó a Rocky</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <div class="container">
+      <div class="contacto-content">
+        <div class="contacto-info">
+          <h2 class="section-title">¿Listo para adoptar?</h2>
+          <p>Contáctanos y te ayudaremos a encontrar a tu compañero perfecto</p>
+          <div class="info-items">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <span>Calle de los Perritos 123, Ciudad</span>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <span>+34 123 456 789</span>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">✉️</span>
+              <span>hola@puppylove.com</span>
+            </div>
+          </div>
+        </div>
+        <form class="contacto-form" id="contactForm">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos qué tipo de perrito buscas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text">PuppyLove</span>
+          </div>
+          <p>Conectando corazones peludos con familias amorosas desde 2020</p>
+        </div>
+        <div class="footer-links">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#perritos">Perritos</a></li>
+            <li><a href="#sobre">Sobre Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PuppyLove. Hecho con ❤️ para los perritos</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de adopción -->
+  <div class="modal" id="adoptModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Contenido dinámico -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
